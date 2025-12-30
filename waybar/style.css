@@ -1,0 +1,81 @@
+@define-color bg_dim	#1E2326;
+@define-color bg3	#374145;
+@define-color fg 	#D3C6AA;
+@define-color green	#A7C080;
+@define-color red	#E67E80;
+@define-color orange	#E69875;
+@define-color yellow	#DBBC7F;
+@define-color blue #83C092;
+
+* {
+    font-size: 14px;
+    font-family: "JetBrainsMono Nerd Font Propo";
+}
+
+#waybar {
+  background: rgba(30, 35, 38, 0.95);
+}
+
+#workspaces button.active,
+#clock, #tray, #pulseaudio, #network,
+#backlight, #battery {
+  background: @bg3;
+  margin: 7px
+}
+
+#clock, #tray, #pulseaudio, #network,
+#backlight, #battery {
+  padding: 4px 10px;
+  border-radius: 20px;
+}
+
+/* Estilo general de los workspaces */
+#workspaces button {
+  padding: 0 8px;
+  color: @fg;
+  background: transparent;
+  border: none;
+}
+
+/* Cuando el workspace está activo */
+#workspaces button.active {
+  color: @fg;        /* texto/icono en blanco */
+  background: @bg3;
+  border-radius: 6px;
+  margin: 7px;
+}
+
+/* Cuando el workspace está vacío */
+#workspaces button.empty {
+  color: #555555;
+}
+
+/* Cuando el workspace tiene ventanas pero no está activo */
+#workspaces button.occupied {
+  color: #88c0d0;
+}
+
+#clock{
+  border-radius: 20px;
+  padding: 4px 10px;
+  color: @fg;
+  background: @bg3;
+  margin: 7px;
+}
+
+#pulseaudio {
+  color: @green;
+}
+
+#network {
+  color: @red;
+}
+
+#backlight {
+  color: @yellow;
+}
+
+#battery {
+  color: @orange;
+}
+
